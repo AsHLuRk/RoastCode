@@ -47,9 +47,9 @@ const ROAST_DATABASE = {
     { value: 9, message: "Recursive loops without a base case? Enjoy the Stack Overflow.", target: "Pointing to: Missing recursion exit." }
   ],
   default: [
-    { value: 0, message: "This code is so mid, even AI is bored looking at it.", target: "Pointing to: Lack of complexity or creativity." },
-    { value: 1, message: "Did you write this with your eyes closed?", target: "Pointing to: General structural messiness." },
-    { value: 2, message: "Your logic is like a circle: it has no point.", target: "Pointing to: Redundant or circular logic." },
+    { value: 0, message: "This code is so mid, even AI is bored looking at it. So work on it", target: "Pointing to: Lack of complexity or creativity." },
+    { value: 1, message: "Did you write this with your eyes closed? Shame Shame ", target: "Pointing to: General structural messiness." },
+    { value: 2, message: "Your logic is like a circle: it has no point. Try harder", target: "Pointing to: Redundant or circular logic." },
     { value: 3, message: "This code looks like a bowl of spaghetti that was left in the rain.", target: "Pointing to: Poor indentation and structure." },
     { value: 4, message: "I’ve seen better architecture in a gingerbread house.", target: "Pointing to: Lack of modularity or design patterns." },
     { value: 5, message: "If frustration was a programming language, it would look like this.", target: "Pointing to: Obfuscated or confusing logic." },
@@ -200,7 +200,7 @@ useEffect(() => {
             <button 
               onClick={triggerRoast}
               disabled={isAnalyzing}
-              className={`relative z-10 mt-6 px-12 py-4 rounded-full font-bold transition-all duration-300 transform active:scale-95
+              className={`relative z-10 mt-6 px-12 py-4 rounded-full font-bold transition-all duration-300 transform active:scale-90
                 ${isAnalyzing 
                   ? "bg-gray-800 text-gray-500 cursor-wait shadow-none" 
                   : "bg-purple-600 hover:bg-purple-500 text-white shadow-[0_0_20px_rgba(139,92,246,0.4)]"
@@ -213,7 +213,7 @@ useEffect(() => {
         </main>
 
         {/* Footer info */}
-        <footer className="mt-20 text-gray-600 text-[10px] uppercase tracking-[0.2em]">
+        <footer className="mt-20 text-gray-600 text-[11px] uppercase tracking-[0.2em]">
           Powered by React + Vanta.js + Coffee
         </footer>
       </div>
