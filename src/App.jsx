@@ -18,8 +18,8 @@ const ROAST_DATABASE = {
     { value: 4, message: "The 90s called, they want their 'var' back.", target: "Pointing to: Deprecated coding standards." },
     { value: 5, message: "Hoisting is not a personality trait, stop relying on it.", target: "Pointing to: Unexpected behavior with var hoisting." },
     { value: 6, message: "I bet you still use 'float: left' for layouts too, don't you?", target: "Pointing to: Ancient development habits." },
-    { value: 7, message: "Global scope pollution is your middle name.", target: "Pointing to: Risk of overwriting window properties." },
-    { value: 8, message: "This 'var' is leaking more than a cheap faucet.", target: "Pointing to: Variable leakage outside of intended blocks." },
+    { value: 7, message: "Global scope pollution is your middle name. Wasn't that a good one", target: "Pointing to: Risk of overwriting window properties." },
+    { value: 8, message: "This 'var' is leaking more than a cheap faucet. Do better", target: "Pointing to: Variable leakage outside of intended blocks." },
     { value: 9, message: "You’re coding like it’s 2014. Update your brain.js.", target: "Pointing to: Failure to adopt ES6+ standards." }
   ],
   console: [
@@ -32,7 +32,7 @@ const ROAST_DATABASE = {
     { value: 6, message: "Your console is screaming for mercy.", target: "Pointing to: Performance overhead of excessive logging." },
     { value: 7, message: "Is this a chat room? Why are you talking to the terminal so much?", target: "Pointing to: Unnecessary stdout noise."},
     { value: 8, message: "I hope you like reading novels, because that's what your logs are.", target: "Pointing to: Log-heavy execution flow." },
-    { value: 9, message: "Logging sensitive data? Why not just tweet the user's password?", target: "Pointing to: Security risks of production logging."}
+    { value: 9, message: "Logging sensitive data? Why not just tweet the user's password? haha", target: "Pointing to: Security risks of production logging."}
   ],
   loop: [
     { value: 0, message: "A while(true) loop? Are you trying to melt the user's CPU?", target: "Pointing to: Potential infinite loop risk." },
